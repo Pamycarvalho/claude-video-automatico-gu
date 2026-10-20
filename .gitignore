@@ -1,0 +1,6 @@
+*.mp4
+*.wav
+*.f32
+*.u8
+*.npy
+node_modules/

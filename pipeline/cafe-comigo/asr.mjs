@@ -1,0 +1,11 @@
+import {pipeline, env} from '@huggingface/transformers';
+import fs from 'fs';
+const W=process.argv[2];
+env.allowRemoteModels=false; env.localModelPath=W+'/models/ws/package/models/';
+const buf=fs.readFileSync(W+'/audio16k.f32');
+const audio=new Float32Array(buf.buffer,buf.byteOffset,buf.length/4);
+const asr=await pipeline('automatic-speech-recognition','Xenova/whisper-small',{dtype:'q8'});
+const mode=process.argv[3]||'word';
+const out=await asr(audio,{language:'portuguese',task:'transcribe',return_timestamps: mode==='word'?'word':true,chunk_length_s:30,stride_length_s:5});
+fs.writeFileSync(W+`/asr_${mode}.json`,JSON.stringify(out,null,1));
+console.log(out.text);
