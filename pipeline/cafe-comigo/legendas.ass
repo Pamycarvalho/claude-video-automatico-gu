@@ -9,6 +9,7 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Karaoke,Story Script,112,&H00DCE9F3,&H00DCE9F3,&H00140C0A,&H64100A0A,0,0,0,0,100,100,1,0,1,3,3,2,110,110,380,1
 Style: Title,Story Script,92,&H00DCE9F3,&H00DCE9F3,&H00140C0A,&H64100A0A,0,0,0,0,100,100,2,0,1,1.6,2,8,110,110,250,1
+Style: Headline,DM Serif Display,100,&H00DCE9F3,&H00DCE9F3,&H00140C0A,&H78000000,0,1,0,0,100,100,0,0,1,2.4,4,5,90,90,0,1
 Style: End,Story Script,120,&H00DCE9F3,&H00DCE9F3,&H00140C0A,&H00000000,0,0,0,0,100,100,2,0,1,0,0,5,110,110,0,1
 
 [Events]
@@ -237,5 +238,119 @@ Dialogue: 1,0:00:57.58,0:00:57.76,Karaoke,,0,0,0,,{\an5\move(540,1247,540,1251)\
 Dialogue: 1,0:00:57.76,0:00:58.38,Karaoke,,0,0,0,,{\an5\move(540,1252,540,1267)\blur0.6}bem {\c&H003A1EC2\fscx118\fscy118\t(0,100,\fscx100\fscy100)}enraizada,{\c&H00DCE9F3\fscx100\fscy100}
 Dialogue: 1,0:00:58.38,0:00:58.52,Karaoke,,0,0,0,,{\an5\move(540,1268,540,1271)\blur0.6}{\c&H003A1EC2\fscx112\fscy112\t(0,100,\fscx100\fscy100)}bem{\c&H00DCE9F3\fscx100\fscy100} {\alpha&H60&}construída...{\alpha&H00&}
 Dialogue: 1,0:00:58.52,0:00:59.24,Karaoke,,0,0,0,,{\an5\move(540,1271,540,1289)\blur0.6}bem {\c&H003A1EC2\fscx118\fscy118\t(0,100,\fscx100\fscy100)}construída...{\c&H00DCE9F3\fscx100\fscy100}
-Dialogue: 0,0:00:04.63,0:00:08.08,Title,,0,0,0,,{\fad(600,700)\blur0.8}um café comigo
+Dialogue: 0,0:00:05.25,0:00:08.58,Title,,0,0,0,,{\fad(600,700)\blur0.8}um café comigo
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,380)\1c&H000000&\alpha&H5A&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,384)\1c&H000000&\alpha&H5A&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,388)\1c&H000000&\alpha&H5B&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,392)\1c&H000000&\alpha&H5B&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,396)\1c&H000000&\alpha&H5C&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,400)\1c&H000000&\alpha&H5C&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,404)\1c&H000000&\alpha&H5D&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,408)\1c&H000000&\alpha&H5E&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,412)\1c&H000000&\alpha&H5E&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,416)\1c&H000000&\alpha&H5F&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,420)\1c&H000000&\alpha&H60&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,424)\1c&H000000&\alpha&H61&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,428)\1c&H000000&\alpha&H62&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,432)\1c&H000000&\alpha&H63&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,436)\1c&H000000&\alpha&H64&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,440)\1c&H000000&\alpha&H65&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,444)\1c&H000000&\alpha&H66&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,448)\1c&H000000&\alpha&H67&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,452)\1c&H000000&\alpha&H68&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,456)\1c&H000000&\alpha&H69&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,460)\1c&H000000&\alpha&H6A&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,464)\1c&H000000&\alpha&H6B&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,468)\1c&H000000&\alpha&H6C&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,472)\1c&H000000&\alpha&H6D&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,476)\1c&H000000&\alpha&H6E&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,480)\1c&H000000&\alpha&H6F&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,484)\1c&H000000&\alpha&H71&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,488)\1c&H000000&\alpha&H72&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,492)\1c&H000000&\alpha&H73&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,496)\1c&H000000&\alpha&H74&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,500)\1c&H000000&\alpha&H76&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,504)\1c&H000000&\alpha&H77&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,508)\1c&H000000&\alpha&H78&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,512)\1c&H000000&\alpha&H79&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,516)\1c&H000000&\alpha&H7B&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,520)\1c&H000000&\alpha&H7C&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,524)\1c&H000000&\alpha&H7D&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,528)\1c&H000000&\alpha&H7F&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,532)\1c&H000000&\alpha&H80&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,536)\1c&H000000&\alpha&H82&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,540)\1c&H000000&\alpha&H83&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,544)\1c&H000000&\alpha&H84&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,548)\1c&H000000&\alpha&H86&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,552)\1c&H000000&\alpha&H87&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,556)\1c&H000000&\alpha&H89&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,560)\1c&H000000&\alpha&H8A&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,564)\1c&H000000&\alpha&H8C&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,568)\1c&H000000&\alpha&H8D&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,572)\1c&H000000&\alpha&H8F&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,576)\1c&H000000&\alpha&H90&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,580)\1c&H000000&\alpha&H92&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,584)\1c&H000000&\alpha&H93&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,588)\1c&H000000&\alpha&H95&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,592)\1c&H000000&\alpha&H96&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,596)\1c&H000000&\alpha&H98&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,600)\1c&H000000&\alpha&H9A&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,604)\1c&H000000&\alpha&H9B&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,608)\1c&H000000&\alpha&H9D&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,612)\1c&H000000&\alpha&H9E&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,616)\1c&H000000&\alpha&HA0&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,620)\1c&H000000&\alpha&HA2&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,624)\1c&H000000&\alpha&HA3&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,628)\1c&H000000&\alpha&HA5&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,632)\1c&H000000&\alpha&HA7&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,636)\1c&H000000&\alpha&HA8&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,640)\1c&H000000&\alpha&HAA&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,644)\1c&H000000&\alpha&HAC&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,648)\1c&H000000&\alpha&HAE&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,652)\1c&H000000&\alpha&HAF&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,656)\1c&H000000&\alpha&HB1&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,660)\1c&H000000&\alpha&HB3&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,664)\1c&H000000&\alpha&HB5&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,668)\1c&H000000&\alpha&HB6&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,672)\1c&H000000&\alpha&HB8&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,676)\1c&H000000&\alpha&HBA&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,680)\1c&H000000&\alpha&HBC&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,684)\1c&H000000&\alpha&HBE&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,688)\1c&H000000&\alpha&HBF&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,692)\1c&H000000&\alpha&HC1&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,696)\1c&H000000&\alpha&HC3&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,700)\1c&H000000&\alpha&HC5&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,704)\1c&H000000&\alpha&HC7&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,708)\1c&H000000&\alpha&HC9&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,712)\1c&H000000&\alpha&HCB&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,716)\1c&H000000&\alpha&HCD&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,720)\1c&H000000&\alpha&HCE&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,724)\1c&H000000&\alpha&HD0&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,728)\1c&H000000&\alpha&HD2&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,732)\1c&H000000&\alpha&HD4&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,736)\1c&H000000&\alpha&HD6&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,740)\1c&H000000&\alpha&HD8&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,744)\1c&H000000&\alpha&HDA&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,748)\1c&H000000&\alpha&HDC&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,752)\1c&H000000&\alpha&HDE&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,756)\1c&H000000&\alpha&HE0&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,760)\1c&H000000&\alpha&HE2&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,764)\1c&H000000&\alpha&HE4&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,768)\1c&H000000&\alpha&HE6&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,772)\1c&H000000&\alpha&HE8&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,776)\1c&H000000&\alpha&HEA&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,780)\1c&H000000&\alpha&HEC&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,784)\1c&H000000&\alpha&HEE&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,788)\1c&H000000&\alpha&HF0&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,792)\1c&H000000&\alpha&HF2&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,796)\1c&H000000&\alpha&HF4&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,800)\1c&H000000&\alpha&HF6&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,804)\1c&H000000&\alpha&HF8&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,808)\1c&H000000&\alpha&HFA&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,812)\1c&H000000&\alpha&HFC&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,816)\1c&H000000&\alpha&HFF&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 4 0 4{\p0}
+Dialogue: 0,0:00:00.10,0:00:05.00,Headline,,0,0,0,,{\an7\pos(-40,-40)\1c&H000000&\alpha&H5A&\bord0\shad0\blur0\fad(300,400)\p1}m 0 0 l 1160 0 1160 420 0 420{\p0}
+Dialogue: 2,0:00:00.25,0:00:05.00,Headline,,0,0,0,,{\an5\move(540,322,540,300,0,520)\fad(380,400)\blur0.5}eu deixei de ser
+Dialogue: 2,0:00:00.47,0:00:05.00,Headline,,0,0,0,,{\an5\move(540,432,540,410,0,520)\fad(380,400)\blur0.5}a amiga que
+Dialogue: 2,0:00:00.69,0:00:05.00,Headline,,0,0,0,,{\an5\move(540,557,540,535,0,520)\fad(380,400)\blur0.5\c&H003A1EC2\fs116}absorve tudo.
 Dialogue: 0,0:00:58.29,0:00:59.34,End,,0,0,0,,{\fad(350,0)\blur0.6}continua...

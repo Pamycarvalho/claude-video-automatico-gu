@@ -101,6 +101,7 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Karaoke,Story Script,112,{CREAM},{CREAM},&H00140C0A,{SHADOW},0,0,0,0,100,100,1,0,1,3,3,2,110,110,380,1
 Style: Title,Story Script,92,{CREAM},{CREAM},&H00140C0A,{SHADOW},0,0,0,0,100,100,2,0,1,1.6,2,8,110,110,250,1
+Style: Headline,DM Serif Display,100,{CREAM},{CREAM},&H00140C0A,&H78000000,0,1,0,0,100,100,0,0,1,2.4,4,5,90,90,0,1
 Style: End,Story Script,120,{CREAM},{CREAM},&H00140C0A,&H00000000,0,0,0,0,100,100,2,0,1,0,0,5,110,110,0,1
 
 [Events]
@@ -112,7 +113,24 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         pos = f'\\pos(540,{y1:.0f})' if abs(y2 - y1) < 2 else f'\\move(540,{y1:.0f},540,{y2:.0f})'
         lines.append(f'Dialogue: 1,{ts(st)},{ts(en)},Karaoke,,0,0,0,,{{\\an5{pos}\\blur0.6}}{txt}')
     t1 = SHOTS[1]['out'][0]
-    lines.append(f'Dialogue: 0,{ts(t1 + 0.35)},{ts(t1 + 3.8)},Title,,0,0,0,,{{\\fad(600,700)\\blur0.8}}um café comigo')
+    lines.append(f'Dialogue: 0,{ts(t1 + 0.97)},{ts(t1 + 4.3)},Title,,0,0,0,,{{\\fad(600,700)\\blur0.8}}um café comigo')
+    # headline dos 5 primeiros segundos (sobre degradê escuro no topo, para ler na parede clara)
+    HL_END = 5.0
+    steps = 110
+    for k in range(steps):
+        y0 = 380 + k * 4
+        a = int(0x5A + (0xFF - 0x5A) * ((k + 1) / steps) ** 1.4)
+        lines.append(f'Dialogue: 0,{ts(0.10)},{ts(HL_END)},Headline,,0,0,0,,'
+                     f'{{\\an7\\pos(-40,{y0})\\1c&H000000&\\alpha&H{a:02X}&\\bord0\\shad0\\blur0\\fad(300,400)\\p1}}'
+                     f'm 0 0 l 1160 0 1160 4 0 4{{\\p0}}')
+    lines.append(f'Dialogue: 0,{ts(0.10)},{ts(HL_END)},Headline,,0,0,0,,'
+                 '{\\an7\\pos(-40,-40)\\1c&H000000&\\alpha&H5A&\\bord0\\shad0\\blur0\\fad(300,400)\\p1}'
+                 'm 0 0 l 1160 0 1160 420 0 420{\\p0}')
+    for k, (txt, y, extra) in enumerate([('eu deixei de ser', 300, ''), ('a amiga que', 410, ''),
+                                          ('absorve tudo.', 535, f'\\c{CHERRY}\\fs116')]):
+        st = 0.25 + 0.22 * k
+        lines.append(f'Dialogue: 2,{ts(st)},{ts(HL_END)},Headline,,0,0,0,,'
+                     f'{{\\an5\\move(540,{y + 22},540,{y},0,520)\\fad(380,400)\\blur0.5{extra}}}{txt}')
     lines.append(f'Dialogue: 0,{ts(TOTAL - 1.05)},{ts(TOTAL)},End,,0,0,0,,{{\\fad(350,0)\\blur0.6}}continua...')
     open(os.path.join(W, 'legendas.ass'), 'w').write(hdr + '\n'.join(lines) + '\n')
 

@@ -13,6 +13,7 @@ Memória do editor autônomo. Ao receber um vídeo novo, pular o briefing e ir d
 | Silêncios | Cortar (0,08s de padding) |
 | Trilha | Original procedural (piano, cordas e vinil), −22 LUFS com ducking. Nunca usar música da Lana no arquivo: adicionar pelo app |
 | SFX | Mínimos: projetor e sopro de luz nas transições |
+| Headline | Nos 5 primeiros segundos: serifada DM Serif Display, creme com a frase-chave em cereja, entrando linha a linha sobre degradê escuro no topo |
 | Assinatura | Título "um café comigo" e fecho "continua..." quando o vídeo termina em aberto |
 | Entrega | MP4 H.264 CRF 18 + versão leve, .srt e .ass |
 
