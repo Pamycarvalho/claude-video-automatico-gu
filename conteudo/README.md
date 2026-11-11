@@ -1,6 +1,6 @@
 # Conteúdo produzido
 
-Uma pasta por post, criada pela skill `/produzir-post`: `AAAA-MM-DD-<slug>/`
+Uma pasta por marca e, dentro dela, uma por post, criadas pela skill `/produzir-post <marca> <pedido>`: `conteudo/<marca>/AAAA-MM-DD-<slug>/`
 
 | Arquivo | Quem produz |
 |---|---|

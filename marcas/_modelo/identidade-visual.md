@@ -1,6 +1,6 @@
 # Identidade visual — [PREENCHER: nome da marca]
 
-> Lido por: diretora criativa, diretora de IA, editora. A estética de vídeo da Pamy está em `../PREFERENCIAS_EDICAO.md`.
+> Lido por: diretora criativa, diretora de IA, editora. A estética de vídeo da Pamy está em `preferencias-edicao.md` (mesma pasta).
 
 ## Conceito visual em uma frase
 [PREENCHER]
@@ -30,4 +30,4 @@
 [PREENCHER]
 
 ## Referências
-Coloque as imagens em `marca/referencias/` (produto, ambiente, moodboards aprovados).
+Coloque as imagens em `referencias/` (mesma pasta) (produto, ambiente, moodboards aprovados).

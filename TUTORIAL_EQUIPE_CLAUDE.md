@@ -52,7 +52,7 @@ Cada agente (subagente, no Claude Code) começa **com a memória zerada**. Ele n
 
 ### 2. "Puxa dados atuais" depende de você dar os dados
 O Claude não entra no seu Instagram Insights. A estrategista precisa de um destes caminhos:
-- **Manual (comece por aqui):** exportar o CSV do Meta Business Suite, Metricool ou mLabs e soltar em `marca/dados/`
+- **Manual (comece por aqui):** exportar o CSV do Meta Business Suite, Metricool ou mLabs e soltar em `marcas/<marca>/dados/`
 - **Automático:** um fluxo no n8n/Make que puxa a API da Meta toda semana e grava o CSV na mesma pasta
 - **Tendências:** ela pode usar busca na web, mas trate isso como sinal, não como verdade. Para o nicho de saúde, tendência de busca diz pouco sobre conversão.
 
@@ -89,7 +89,7 @@ Para clientes de saúde e nutrição, o portão 2 inclui um checklist de conform
   skills/
     produzir-post/SKILL.md     ← a "gerente de projeto": roda a esteira
     remotion/                  (já existia)
-marca/                         ← o cérebro compartilhado (PREENCHER)
+marcas/<marca>/                 ← o cérebro de cada marca (musa-editz, deusa-model-777)
   brand-voice.md
   identidade-visual.md
   produtos-e-servicos.md
@@ -102,7 +102,7 @@ conteudo/
     04-assets/  (+ prompts.md)
     05-final/
 pipeline/cafe-comigo/          (já existia: motor de edição)
-PREFERENCIAS_EDICAO.md         (já existia: memória da editora)
+  (preferencias-edicao.md fica dentro de cada marca)
 ```
 
 ### Por que cada decisão
@@ -111,33 +111,33 @@ PREFERENCIAS_EDICAO.md         (já existia: memória da editora)
 |---|---|
 | **Subagentes** em `.claude/agents/` | É o recurso nativo do Claude Code para "pessoas" especializadas: cada uma tem prompt próprio, ferramentas limitadas e contexto limpo. A copywriter não precisa de terminal; a editora precisa. Limitar as ferramentas reduz erro. |
 | **Arquivos numerados** como entrega | É o "briefing" entre as funções. Você consegue abrir, ler e corrigir qualquer etapa no meio do caminho e rodar só dali para frente. |
-| **`marca/` separado de `conteudo/`** | `marca/` muda pouco e todo mundo lê. `conteudo/` muda sempre. Para atender um cliente novo, você troca só o `marca/`. |
+| **`marcas/<marca>/` separado de `conteudo/`** | A pasta da marca muda pouco e todo mundo lê. `conteudo/` muda sempre. Para atender um cliente novo, você troca só o `marca/`. |
 | **Skill orquestradora** (`/produzir-post`) | Subagentes não chamam outros subagentes. Quem coordena a esteira é a sessão principal, e a skill é o roteiro que ela segue. |
 | **A editora reaproveita o seu pipeline** | Você já tem um motor de edição (ASR, EDL, legenda karaokê, look de película). A Pessoa 5 opera essa máquina em vez de reinventar. |
 
 ### Passo a passo para usar
 
 **1. Preencha o cérebro (uma vez por marca).**
-Abra os 3 arquivos em `marca/` e substitua os campos `[PREENCHER]`. Se você já tem o brand book do Brand Start, cole o conteúdo lá. Sem isso, nada funciona direito.
+Abra os 3 arquivos em `marcas/<marca>/` e substitua os campos `[PREENCHER]`. Se você já tem o brand book do Brand Start, cole o conteúdo lá. Sem isso, nada funciona direito.
 
 **2. Coloque dados (semanal).**
-Exporte os insights dos últimos 30 dias em CSV e salve em `marca/dados/`. Se não tiver dados, a estrategista avisa e trabalha só com pauta e tendência.
+Exporte os insights dos últimos 30 dias em CSV e salve em `marcas/<marca>/dados/`. Se não tiver dados, a estrategista avisa e trabalha só com pauta e tendência.
 
 **3. Rode a esteira.** No Claude Code, dentro do repo:
 ```
-/produzir-post reels sobre mitos de proteína para nutricionistas
+/produzir-post musa-editz reels sobre mitos de proteína para nutricionistas
 ```
 A esteira roda a etapa 1 e **para para você aprovar o conceito** (portão 1). Depois que você aprova, ela segue até o final e te entrega a pasta `conteudo/...` com tudo pronto.
 
 **4. Rodar uma pessoa só.** Também funciona:
 ```
-use a copywriter para reescrever o 03-copy.md de conteudo/2026-11-04-mitos-proteina com ganchos mais agressivos
+use a copywriter para reescrever o 03-copy.md de conteudo/musa-editz/2026-11-04-mitos-proteina com ganchos mais agressivos
 ```
 
-**5. Ensine a equipe.** Quando corrigir algo recorrente ("nunca use 'transforme sua vida'"), coloque isso no `marca/brand-voice.md`, não na conversa. A conversa acaba; o arquivo fica.
+**5. Ensine a equipe.** Quando corrigir algo recorrente ("nunca use 'transforme sua vida'"), coloque isso no `marcas/<marca>/brand-voice.md`, não na conversa. A conversa acaba; o arquivo fica.
 
 ### Ordem de implementação recomendada (não tente tudo de uma vez)
-1. **Semana 1:** só `marca/` + copywriter. Teste a copy em 5 posts reais. É onde o ganho aparece mais rápido.
+1. **Semana 1:** só `marcas/<marca>/` + copywriter. Teste a copy em 5 posts reais. É onde o ganho aparece mais rápido.
 2. **Semana 2:** estrategista com CSV manual + diretora criativa.
 3. **Semana 3:** diretora de IA no Nível 1 (prompts que você cola).
 4. **Semana 4:** editora ligada ao pipeline + `/produzir-post` de ponta a ponta.
