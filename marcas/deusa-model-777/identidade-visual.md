@@ -1,16 +1,17 @@
 # Identidade visual — Deusa Model 777
 
-> Lido por: diretora criativa, diretora de IA, editora. A estética de vídeo da Pamy está em `preferencias-edicao.md` (mesma pasta).
+> Lido por: diretora criativa, diretora de IA, editora. A personagem está em `persona.md`; a edição, em `preferencias-edicao.md`.
 
 ## Conceito visual em uma frase
-[ENTREVISTA]
+Glamour quente e próximo: a "deusa" que você conhece de perto, em tons de vinho, dourado e caramelo.
 
 ## Paleta
 | Papel | Hex | Uso |
 |---|---|---|
-| Principal | [ENTREVISTA] | |
-| Apoio | [ENTREVISTA] | |
-| Destaque | [ENTREVISTA] | |
+| Vinho profundo | `#220F12` | Fundos (amostrado das referências) |
+| Vinho batom | `#7A111E` (aprox.) | Destaque, palavra-chave na tela, CTA |
+| Dourado | `#C9A24B` (aprox.) | Detalhes, ícones, a argola como símbolo |
+| Caramelo | `#754E33` | Apoio, cor do cabelo, tons de pele |
 
 ## Tipografia
 - Títulos: [ENTREVISTA]
