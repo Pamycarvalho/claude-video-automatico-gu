@@ -20,7 +20,7 @@ def srt_ts(t):
 # ---------- legenda (karaokê em blocos de até 3 palavras) ----------
 words = json.load(open(os.path.join(D, 'words.json')))
 KEY = {'ducati', '996', '998', 'matrix', 'trinity', 'bmw', '1000', 'rr', 'cruise', 'hunt', 'marrocos', 'triumph',
-       'tr6', 'trophy', 'mcqueen', 'salto', 'bud', 'ekins', 'garagem', 'cinema', 'memória', 'verde', 'contramão'}
+       'tr6', 'trophy', 'mcqueen', 'salto', 'bud', 'ekins', 'garagem', 'créditos', 'verde', 'contramão', 'carenagem', 'chave', 'asfalto', 'reloaded', 'tom'}
 groups, cur = [], []
 for w in words:
     if cur and (len(cur) == 3 or w['s'] - cur[-1]['e'] > 0.35 or len(' '.join(x['w'] for x in cur + [w])) > 22):
@@ -78,8 +78,8 @@ for s, e, txt in ev:
     L.append(f'Dialogue: 5,{ts(s)},{ts(e)},Cap,,0,0,0,,{{\\pos(540,{CAP_Y})}}{txt}')
 
 # abertura
-L.append(f'Dialogue: 6,{ts(0.15)},{ts(6.5)},Hook,,0,0,0,,{{\\pos(540,330)\\fad(150,200)\\t(0,180,\\fscx100\\fscy100)\\fscx120\\fscy120}}RECONHECE')
-L.append(f'Dialogue: 6,{ts(0.35)},{ts(6.5)},Hook,,0,0,0,,{{\\pos(540,455)\\fad(150,200)\\c{AMBER}\\t(0,180,\\fscx100\\fscy100)\\fscx120\\fscy120}}ESSAS TRÊS?')
+L.append(f'Dialogue: 6,{ts(0.15)},{ts(8.2)},Hook,,0,0,0,,{{\\pos(540,330)\\fad(150,200)\\t(0,180,\\fscx100\\fscy100)\\fscx120\\fscy120}}RECONHECE')
+L.append(f'Dialogue: 6,{ts(0.35)},{ts(8.2)},Hook,,0,0,0,,{{\\pos(540,455)\\fad(150,200)\\c{AMBER}\\t(0,180,\\fscx100\\fscy100)\\fscx120\\fscy120}}ESSAS TRÊS?')
 
 # blocos de cada moto
 for seg in SEGMENTS[1:4]:
@@ -91,12 +91,12 @@ for seg in SEGMENTS[1:4]:
     L.append(f'Dialogue: 6,{ts(a + 0.3)},{ts(b)},Film,,0,0,0,,{{\\pos(540,470)\\fad(200,150){fs}}}{film}')
 
 # destaque do salto
-L.append(f'Dialogue: 7,{ts(43.6)},{ts(46.3)},Tag,,0,0,0,,{{\\pos(540,1370)\\fad(120,150)\\t(0,150,\\fscx100\\fscy100)\\fscx115\\fscy115}}O SALTO FOI DE BUD EKINS')
+L.append(f'Dialogue: 7,{ts(75.84)},{ts(80.1)},Tag,,0,0,0,,{{\\pos(540,1370)\\fad(120,150)\\t(0,150,\\fscx100\\fscy100)\\fscx115\\fscy115}}O SALTO FOI DE BUD EKINS')
 
 # fechamento: nome de cada moto no plano repetido + pergunta
-for (a, b, n) in [(46.4, 48.4, 'DUCATI 996'), (48.4, 50.4, 'BMW S 1000 RR'), (50.4, TOTAL, 'TRIUMPH TR6 TROPHY')]:
+for (a, b, n) in [(80.3, 82.9, 'DUCATI 996'), (82.9, 85.5, 'BMW S 1000 RR'), (85.5, TOTAL, 'TRIUMPH TR6 TROPHY')]:
     L.append(f'Dialogue: 6,{ts(a + 0.05)},{ts(b)},Name,,0,0,0,,{{\\pos(540,380)\\fad(100,100)\\fs110}}{n}')
-L.append(f'Dialogue: 6,{ts(46.6)},{ts(TOTAL - 0.2)},Film,,0,0,0,,{{\\pos(540,250)\\fad(200,200)\\fs54}}QUAL IRIA PRA SUA GARAGEM?')
+L.append(f'Dialogue: 6,{ts(80.5)},{ts(TOTAL - 0.2)},Film,,0,0,0,,{{\\pos(540,250)\\fad(200,200)\\fs54}}QUAL CHAVE VOCÊ PEGAVA?')
 
 open(os.path.join(D, 'motos.ass'), 'w').write(hdr + '\n'.join(L) + '\n')
 with open(os.path.join(D, 'motos.srt'), 'w') as f:
@@ -146,7 +146,7 @@ for k in range(n_eighths):
 pad = sum(np.sin(2 * np.pi * 440 * 2 ** ((m - 69) / 12) * t * (1 + d)) for m in (50, 57, 62) for d in (-0.003, 0.003))
 mus += 0.03 * pad * np.minimum(1, t / 3)
 # riser + impacto em cada virada de bloco
-for c in [6.6, 20.2, 33.8, 46.4]:
+for c in [8.3, 32.4, 54.1, 80.3]:
     n = int(1.2 * SR)
     i0 = int((c - 1.2) * SR)
     tt = np.arange(n) / SR
@@ -167,8 +167,8 @@ sf.write(os.path.join(D, 'music.wav'), mus.astype(np.float32), SR)
 
 # motores (SFX do Magnific) no início de cada bloco e no salto
 sfx = np.zeros((N, 2), np.float32)
-for name, at, g in [('ducati', 6.35, 0.55), ('bmw', 19.95, 0.55), ('triumph', 33.55, 0.5), ('triumph', 42.3, 0.45),
-                    ('ducati', 0.1, 0.35), ('bmw', 2.1, 0.35)]:
+for name, at, g in [('ducati', 8.05, 0.55), ('bmw', 32.15, 0.55), ('triumph', 53.85, 0.5), ('triumph', 65.6, 0.45),
+                    ('ducati', 0.1, 0.35), ('bmw', 2.9, 0.35), ('bmw', 50.3, 0.45)]:
     s = load(os.path.join(D, 'dl', f'sfx_{name}.mp3'))
     i0 = int(at * SR)
     n = min(len(s), N - i0)

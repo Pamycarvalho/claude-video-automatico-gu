@@ -7,19 +7,19 @@ import numpy as np, cv2
 
 D = os.path.dirname(os.path.abspath(__file__))
 FPS, W, H = 30, 1080, 1920
-TOTAL = 52.6
+TOTAL = 88.2
 AMBER = (0xF2, 0xB1, 0x34)
 
 # ---------- linha do tempo (segundos da narração) ----------
 SEGMENTS = [
-    dict(key='abertura', start=0.0, end=6.6),
-    dict(key='ducati', start=6.6, end=20.2, num='01', name='DUCATI 996', film='MATRIX RELOADED • 2003',
+    dict(key='abertura', start=0.0, end=8.3),
+    dict(key='ducati', start=8.3, end=32.4, num='01', name='DUCATI 996', film='MATRIX RELOADED • 2003',
          scene='Trinity na Ducati, desvios no trânsito, close na carenagem'),
-    dict(key='bmw', start=20.2, end=33.8, num='02', name='BMW S 1000 RR', film='MISSÃO: IMPOSSÍVEL – NAÇÃO SECRETA • 2015',
+    dict(key='bmw', start=32.4, end=54.1, num='02', name='BMW S 1000 RR', film='MISSÃO: IMPOSSÍVEL – NAÇÃO SECRETA • 2015',
          scene='Cruise identificado, moto inclinando na curva, aceleração'),
-    dict(key='triumph', start=33.8, end=46.4, num='03', name='TRIUMPH TR6 TROPHY', film='FUGINDO DO INFERNO • 1963',
+    dict(key='triumph', start=54.1, end=80.3, num='03', name='TRIUMPH TR6 TROPHY', film='FUGINDO DO INFERNO • 1963',
          scene='Perseguição no campo, plano aberto do salto, aterrissagem'),
-    dict(key='fechamento', start=46.4, end=TOTAL),
+    dict(key='fechamento', start=80.3, end=TOTAL),
 ]
 
 # Planos: (moto, tempo_inicio_saida, tempo_fim_saida, ponto_de_entrada_no_clipe, zoom)
@@ -31,7 +31,7 @@ def plan():
     shots = []
     # abertura: três cortes rápidos antecipando cada moto
     t = 0.0
-    for k, (m, dur) in enumerate([('ducati', 2.0), ('bmw', 2.0), ('triumph', 2.6)]):
+    for k, (m, dur) in enumerate([('ducati', 2.8), ('bmw', 2.8), ('triumph', 2.7)]):
         shots.append((m, t, t + dur, CLIP_IN.get(f'{m}_teaser', 0.0), 1.15))
         t += dur
     # blocos de cada moto: cortes a cada ~2,2s (mais rápidos na aceleração da BMW)
@@ -45,8 +45,8 @@ def plan():
             src += e - t
             t, i = e, i + 1
     # fechamento: um plano de cada, na mesma ordem
-    t = 46.4
-    for m, dur in [('ducati', 2.0), ('bmw', 2.0), ('triumph', TOTAL - 50.4)]:
+    t = 80.3
+    for m, dur in [('ducati', 2.6), ('bmw', 2.6), ('triumph', TOTAL - 85.5)]:
         shots.append((m, t, t + dur, CLIP_IN.get(f'{m}_final', 0.0), 1.1))
         t += dur
     return shots
@@ -135,7 +135,7 @@ def render_frame(i):
     x = 0.5 + (x - 0.5) * 1.08
     x = x * np.array([1.03, 1.0, 0.95], np.float32)
     # flash branco curto em cada corte de bloco
-    for c in [6.6, 20.2, 33.8, 46.4]:
+    for c in [8.3, 32.4, 54.1, 80.3]:
         d = t - c
         if 0 <= d < 0.12:
             x = x + (1 - d / 0.12) * 0.55
