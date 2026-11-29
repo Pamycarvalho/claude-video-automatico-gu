@@ -1,0 +1,23 @@
+{
+  "_comentario": "Uma referência do Pinterest decomposta. Só o que é TRANSFERÍVEL entra no prompt. A pessoa da foto vai em 'ignorar'.",
+  "id": "ref-01",
+  "fonte": "link do pinterest ou nome do arquivo",
+  "imagem": "01_referencias/ref-01.jpg",
+  "camera": {
+    "plano": "medium close-up",
+    "angulo": "eye level, slightly off-center",
+    "lente": "50mm",
+    "profundidade": "shallow depth of field, creamy bokeh"
+  },
+  "composicao": "subject on the left third, window light falling from the right, negative space on the right",
+  "luz": {
+    "tipo": "soft natural window light",
+    "direcao": "from the right side, 45 degrees",
+    "temperatura": "warm golden late afternoon"
+  },
+  "paleta": ["#E8D5B9", "#8A5A3C", "#2B1D16"],
+  "cenario": "small vintage kitchen with wooden table and linen curtains",
+  "textura": "35mm film grain, slight halation on highlights",
+  "mood": "quiet, contemplative, cozy",
+  "ignorar": ["the woman's face and hair", "her clothing", "any text"]
+}

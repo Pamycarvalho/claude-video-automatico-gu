@@ -1,0 +1,18 @@
+{
+  "_comentario": "Personagem travado. 'identidade' NUNCA muda entre cenas: é colado palavra por palavra. Figurinos são uma camada separada.",
+  "id": "personagem",
+  "nome": "Nome do personagem",
+  "identidade": "a woman in her early 30s, Brazilian, warm light-brown skin, oval face, soft jawline, almond-shaped dark brown eyes, thick natural eyebrows, shoulder-length wavy dark brown hair with a middle part, small mole above the left lip",
+  "tracos_fixos": ["small mole above the left lip", "middle part in the hair"],
+  "expressao_padrao": "calm, gentle half-smile",
+  "imagens_referencia": [
+    "03_personagem/sheet-frente.png",
+    "03_personagem/sheet-34.png",
+    "03_personagem/sheet-perfil.png",
+    "03_personagem/sheet-corpo.png"
+  ],
+  "figurinos": {
+    "casual": "oversized cream knit sweater, high-waisted light-wash jeans, thin gold necklace",
+    "trabalho": "tailored camel blazer over a white silk blouse, black straight trousers, small gold hoop earrings"
+  }
+}

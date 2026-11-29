@@ -1,0 +1,18 @@
+{
+  "_comentario": "Uma cena = um beat do roteiro = um clipe. Uma ação só. Textos de prompt em inglês.",
+  "id": "cena-01",
+  "beat": "Abertura: ela começa o dia sozinha, antes de tudo acontecer.",
+  "tempo_roteiro": "0,0–5,0s",
+  "duracao_s": 5,
+  "referencia": "ref-01",
+  "usar_da_referencia": ["camera", "composicao", "luz", "paleta", "textura", "mood"],
+  "figurino": "casual",
+  "cenario": null,
+  "pose_inicial": "sitting at the wooden table, both hands around a ceramic coffee mug, looking out the window",
+  "expressao": null,
+  "acao_video": "she slowly lifts the mug, takes a small sip and lowers it, then turns her eyes toward the camera with a soft smile",
+  "camera_video": "slow push-in",
+  "rota": "A",
+  "audio": "no music, subtle room tone, a soft ceramic clink when the mug touches the table",
+  "observacoes": ""
+}

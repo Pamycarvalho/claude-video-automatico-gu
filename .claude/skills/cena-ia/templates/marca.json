@@ -1,0 +1,10 @@
+{
+  "_comentario": "Restrições da marca aplicadas em toda cena. Textos em inglês vão direto para o prompt.",
+  "marca": "Nome da marca",
+  "formato": { "aspect_ratio": "9:16", "resolucao_imagem": "2k", "resolucao_video": "1080p" },
+  "paleta": ["#F3E9DC", "#C21E3A", "#2B1D16"],
+  "mood": "warm, nostalgic, cinematic, intimate",
+  "estilo_global": "35mm film photograph, soft halation, fine film grain, slightly lifted blacks",
+  "proibido": ["text", "logos", "watermark", "extra fingers", "plastic skin", "oversaturated colors"],
+  "area_livre": "keep the upper third and the bottom band of the frame clean for on-screen text"
+}
